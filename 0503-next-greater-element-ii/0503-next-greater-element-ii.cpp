@@ -5,7 +5,6 @@ public:
         stack<int> st;
         vector<int> ans(n, -1);
         for (int i = 0; i < 2 * n; i++) {
-
             int curr = nums[i % n];
             while (!st.empty() && curr > nums[st.top()]){
                 ans[st.top()] = curr;
