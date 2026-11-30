@@ -1,28 +1,19 @@
-#include <stack>
-#include <utility>
-
 class StockSpanner {
-private:
-    // Stack stores pairs of {price, span}
-    std::stack<std::pair<int, int>> st;
-
 public:
+    stack<pair<int, int>> st;
     StockSpanner() {
         
     }
     
     int next(int price) {
         int span = 1;
-        
-        // Pop all previous elements with price <= current price and accumulate their spans
-        while (!st.empty() && st.top().first <= price) {
+
+        while(!st.empty() && st.top().first <= price){
             span += st.top().second;
             st.pop();
         }
-        
-        // Push the current price and its total accumulated span
+
         st.push({price, span});
-        
         return span;
     }
 };
