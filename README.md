@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0079-word-search) |
 | [0151-reverse-words-in-a-string](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0151-reverse-words-in-a-string) |
 | [0179-largest-number](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0179-largest-number) |
+| [0227-basic-calculator-ii](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0227-basic-calculator-ii) |
 | [0273-integer-to-english-words](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0273-integer-to-english-words) |
 | [0394-decode-string](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0402-remove-k-digits) |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0013-roman-to-integer) |
 | [0189-rotate-array](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0202-happy-number) |
+| [0227-basic-calculator-ii](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0227-basic-calculator-ii) |
 | [0258-add-digits](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0268-missing-number) |
 | [0273-integer-to-english-words](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0273-integer-to-english-words) |
@@ -218,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0042-trapping-rain-water) |
 | [0225-implement-stack-using-queues](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0225-implement-stack-using-queues) |
+| [0227-basic-calculator-ii](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0227-basic-calculator-ii) |
 | [0234-palindrome-linked-list](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0402-remove-k-digits) |
