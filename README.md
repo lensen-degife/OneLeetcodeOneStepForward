@@ -133,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0904-fruit-into-baskets) |
 | [0905-sort-array-by-parity](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0912-sort-an-array) |
+| [1381-design-a-stack-with-increment-operation](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/1381-design-a-stack-with-increment-operation) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/2545-sort-the-students-by-their-kth-score) |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
@@ -236,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0901-online-stock-span](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0901-online-stock-span) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1381-design-a-stack-with-increment-operation](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/1381-design-a-stack-with-increment-operation) |
 | [1544-make-the-string-great](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/1544-make-the-string-great) |
 ## Design
 |  |
@@ -244,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0225-implement-stack-using-queues](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0225-implement-stack-using-queues) |
 | [0622-design-circular-queue](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0622-design-circular-queue) |
 | [0901-online-stock-span](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0901-online-stock-span) |
+| [1381-design-a-stack-with-increment-operation](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/1381-design-a-stack-with-increment-operation) |
 ## Queue
 |  |
 | ------- |
