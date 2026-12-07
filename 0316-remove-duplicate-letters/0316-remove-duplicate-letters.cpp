@@ -1,28 +1,36 @@
 class Solution {
 public:
     string removeDuplicateLetters(string s) {
-        vector<int> lastIndex(26, 0);
+        unordered_map<char, int> lastIndex;
+        unordered_map<char, bool> inStack;
+        stack<char> st;
+
         for (int i = 0; i < s.size(); i++) {
-            lastIndex[s[i] - 'a'] = i;
+            lastIndex[s[i]] = i;
         }
 
-        vector<bool> seen(26, false);
-        string st; 
         for (int i = 0; i < s.size(); i++) {
             char c = s[i];
-            int idx = c - 'a';
 
-            if (seen[idx]) continue;
-
-            while (!st.empty() && st.back() > c && lastIndex[st.back() - 'a'] > i) {
-                seen[st.back() - 'a'] = false;
-                st.pop_back();
+            if (inStack[c]) {
+                continue;
             }
 
-            st.push_back(c);
-            seen[idx] = true;
+            while (!st.empty() && st.top() > c && lastIndex[st.top()] > i) {
+                inStack[st.top()] = false;
+                st.pop();
+            }
+
+            st.push(c);
+            inStack[c] = true;
         }
 
-        return st;
+        string ans;
+        while (!st.empty()) {
+            ans += st.top();
+            st.pop();
+        }
+        reverse(ans.begin(), ans.end());
+        return ans;
     }
 };
