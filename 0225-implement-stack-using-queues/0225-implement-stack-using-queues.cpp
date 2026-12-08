@@ -1,31 +1,43 @@
 class MyStack {
 private:
-    std::queue<int> q;
+    queue<int> output;
+    queue<int> input;
 
 public:
-    MyStack() {}
+    MyStack() {
+        
+    }
     
     void push(int x) {
-        int s = q.size();
-        q.push(x);      
-        
-        for (int i = 0; i < s; i++) {
-            q.push(q.front()); 
-            q.pop();          
+        input.push(x);
+
+        while(!output.empty()){
+            input.push(output.front());
+            output.pop();
         }
+        swap(input, output);
     }
     
     int pop() {
-        int topElement = q.front();
-        q.pop();
-        return topElement;
+        int topVal = output.front();
+        output.pop();
+        return topVal;
     }
     
     int top() {
-        return q.front();
+        return output.front();
     }
     
     bool empty() {
-        return q.empty();
+        return input.empty() && output.empty();
     }
 };
+
+/**
+ * Your MyStack object will be instantiated and called as such:
+ * MyStack* obj = new MyStack();
+ * obj->push(x);
+ * int param_2 = obj->pop();
+ * int param_3 = obj->top();
+ * bool param_4 = obj->empty();
+ */
