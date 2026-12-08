@@ -228,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0042-trapping-rain-water) |
 | [0225-implement-stack-using-queues](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0225-implement-stack-using-queues) |
 | [0227-basic-calculator-ii](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0227-basic-calculator-ii) |
+| [0232-implement-queue-using-stacks](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0234-palindrome-linked-list) |
 | [0316-remove-duplicate-letters](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0316-remove-duplicate-letters) |
 | [0394-decode-string](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0394-decode-string) |
@@ -247,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0146-lru-cache](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0146-lru-cache) |
 | [0225-implement-stack-using-queues](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0232-implement-queue-using-stacks) |
 | [0622-design-circular-queue](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0622-design-circular-queue) |
 | [0901-online-stock-span](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0901-online-stock-span) |
 | [1381-design-a-stack-with-increment-operation](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/1381-design-a-stack-with-increment-operation) |
@@ -254,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0232-implement-queue-using-stacks) |
 | [0239-sliding-window-maximum](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0239-sliding-window-maximum) |
 | [0622-design-circular-queue](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0622-design-circular-queue) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/1823-find-the-winner-of-the-circular-game) |
