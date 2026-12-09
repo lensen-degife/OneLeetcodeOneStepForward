@@ -129,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0503-next-greater-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0560-subarray-sum-equals-k) |
 | [0622-design-circular-queue](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0622-design-circular-queue) |
+| [0641-design-circular-deque](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0641-design-circular-deque) |
 | [0704-binary-search](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0739-daily-temperatures) |
 | [0904-fruit-into-baskets](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0904-fruit-into-baskets) |
@@ -250,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0225-implement-stack-using-queues](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0232-implement-queue-using-stacks) |
 | [0622-design-circular-queue](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0622-design-circular-queue) |
+| [0641-design-circular-deque](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0641-design-circular-deque) |
 | [0901-online-stock-span](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0901-online-stock-span) |
 | [1381-design-a-stack-with-increment-operation](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/1381-design-a-stack-with-increment-operation) |
 ## Queue
@@ -259,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0232-implement-queue-using-stacks](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0232-implement-queue-using-stacks) |
 | [0239-sliding-window-maximum](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0239-sliding-window-maximum) |
 | [0622-design-circular-queue](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0622-design-circular-queue) |
+| [0641-design-circular-deque](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0641-design-circular-deque) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Monotonic Stack
 |  |
@@ -293,6 +296,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0234-palindrome-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0445-add-two-numbers-ii) |
 | [0622-design-circular-queue](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0622-design-circular-queue) |
+| [0641-design-circular-deque](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0641-design-circular-deque) |
 | [0876-middle-of-the-linked-list](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0876-middle-of-the-linked-list) |
 ## Divide and Conquer
 |  |
