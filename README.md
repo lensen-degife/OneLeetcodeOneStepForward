@@ -137,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0912-sort-an-array](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0912-sort-an-array) |
 | [1381-design-a-stack-with-increment-operation](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/1381-design-a-stack-with-increment-operation) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [2073-time-needed-to-buy-tickets](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/2073-time-needed-to-buy-tickets) |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/2545-sort-the-students-by-their-kth-score) |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
 ## Two Pointers
@@ -201,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0054-spiral-matrix) |
 | [0258-add-digits](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0258-add-digits) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [2073-time-needed-to-buy-tickets](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/2073-time-needed-to-buy-tickets) |
 ## Number Theory
 |  |
 | ------- |
@@ -263,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0622-design-circular-queue](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0641-design-circular-deque) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [2073-time-needed-to-buy-tickets](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/2073-time-needed-to-buy-tickets) |
 ## Monotonic Stack
 |  |
 | ------- |
