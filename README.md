@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0409-longest-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0424-longest-repeating-character-replacement) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0844-backspace-string-compare](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0287-find-the-duplicate-number) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0844-backspace-string-compare](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0876-middle-of-the-linked-list) |
 | [0905-sort-array-by-parity](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0905-sort-array-by-parity) |
 ## Greedy
@@ -201,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0054-spiral-matrix) |
 | [0258-add-digits](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0258-add-digits) |
+| [0844-backspace-string-compare](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0844-backspace-string-compare) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2073-time-needed-to-buy-tickets](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/2073-time-needed-to-buy-tickets) |
 ## Number Theory
@@ -240,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0739-daily-temperatures) |
+| [0844-backspace-string-compare](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0856-score-of-parentheses) |
 | [0901-online-stock-span](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0901-online-stock-span) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0921-minimum-add-to-make-parentheses-valid) |
