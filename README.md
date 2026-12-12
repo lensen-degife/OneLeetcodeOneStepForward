@@ -387,6 +387,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0079-word-search) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0104-maximum-depth-of-binary-tree) |
 ## Algorithm X
 |  |
 | ------- |
@@ -400,4 +401,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0856-score-of-parentheses](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+## Tree
+|  |
+| ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0104-maximum-depth-of-binary-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0104-maximum-depth-of-binary-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0104-maximum-depth-of-binary-tree) |
 <!---LeetCode Topics End-->
