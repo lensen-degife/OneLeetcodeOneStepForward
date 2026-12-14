@@ -13,7 +13,7 @@ class Solution {
 public:
     TreeNode* invertTree(TreeNode* root) {
         if(root == nullptr){
-            return root;
+            return nullptr;
         }
         TreeNode* temp = root->left;
         root->left = root->right;
