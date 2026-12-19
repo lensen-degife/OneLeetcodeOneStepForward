@@ -16,14 +16,10 @@ public:
         else {
             // Case 1 & 2: Node has 0 or 1 child
             if (root->left == nullptr) {
-                TreeNode* temp = root->right;
-                delete root;
-                return temp;
+                return root->right;
             } 
             else if (root->right == nullptr) {
-                TreeNode* temp = root->left;
-                delete root;
-                return temp;
+                return root->left;
             }
 
             // Case 3: Node has 2 children
