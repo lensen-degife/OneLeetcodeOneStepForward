@@ -1,42 +1,39 @@
 class MinStack {
 private:
-    stack<int> st;
-    stack<int> m;
+    std::stack<long long> st;
+    long long minVal;
 
 public:
     MinStack() {}
 
     void push(int value) {
-        st.push(value);
-        if (!m.empty()) {
-            m.push(min(value, m.top()));
+        long long val = value;
+        if (st.empty()) {
+            minVal = val;
+            st.push(val);
+        } else if (val < minVal) {
+            st.push(2 * val - minVal); // Encode previous min
+            minVal = val;
         } else {
-            m.push(value);
+            st.push(val);
         }
     }
 
     void pop() {
-        if (!st.empty()) {
-            st.pop();
-            m.pop();
+        if (st.empty()) return;
+        long long topVal = st.top();
+        st.pop();
+        if (topVal < minVal) {
+            minVal = 2 * minVal - topVal; // Restore previous min
         }
     }
 
     int top() {
-        if (st.empty()) {
-            return -1;
-        }
-        return st.top();
+        long long topVal = st.top();
+        return (topVal < minVal) ? (int)minVal : (int)topVal;
     }
 
-    int getMin() { return m.top(); }
+    int getMin() {
+        return (int)minVal;
+    }
 };
-
-/**
- * Your MinStack object will be instantiated and called as such:
- * MinStack* obj = new MinStack();
- * obj->push(value);
- * obj->pop();
- * int param_3 = obj->top();
- * int param_4 = obj->getMin();
- */
