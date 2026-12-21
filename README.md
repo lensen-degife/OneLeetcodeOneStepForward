@@ -137,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0904-fruit-into-baskets) |
 | [0905-sort-array-by-parity](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0912-sort-an-array) |
+| [0994-rotting-oranges](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0994-rotting-oranges) |
 | [1381-design-a-stack-with-increment-operation](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/1381-design-a-stack-with-increment-operation) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2073-time-needed-to-buy-tickets](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/2073-time-needed-to-buy-tickets) |
@@ -374,6 +375,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0054-spiral-matrix) |
 | [0079-word-search](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0079-word-search) |
+| [0994-rotting-oranges](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0994-rotting-oranges) |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/2545-sort-the-students-by-their-kth-score) |
 ## Prefix Sum
 |  |
@@ -437,6 +439,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0226-invert-binary-tree) |
+| [0994-rotting-oranges](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0994-rotting-oranges) |
 ## Binary Tree
 |  |
 | ------- |
