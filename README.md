@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0347-top-k-frequent-elements) |
 | [0409-longest-palindrome](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0409-longest-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0424-longest-repeating-character-replacement) |
 | [0496-next-greater-element-i](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0496-next-greater-element-i) |
@@ -128,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0287-find-the-duplicate-number) |
+| [0347-top-k-frequent-elements](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0347-top-k-frequent-elements) |
 | [0496-next-greater-element-i](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0503-next-greater-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0560-subarray-sum-equals-k) |
@@ -192,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0347-top-k-frequent-elements) |
 | [0905-sort-array-by-parity](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0912-sort-an-array) |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/2545-sort-the-students-by-their-kth-score) |
@@ -319,12 +322,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0004-median-of-two-sorted-arrays) |
 | [0053-maximum-subarray](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0053-maximum-subarray) |
 | [0215-kth-largest-element-in-an-array](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0912-sort-an-array) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0215-kth-largest-element-in-an-array) |
 | [0239-sliding-window-maximum](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0239-sliding-window-maximum) |
+| [0347-top-k-frequent-elements](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0912-sort-an-array) |
 ## Merge Sort
 |  |
@@ -333,6 +338,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bucket Sort
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0912-sort-an-array) |
 ## Radix Sort
 |  |
@@ -341,6 +347,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting Sort
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0912-sort-an-array) |
 ## Quicksort
 |  |
@@ -480,4 +487,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
