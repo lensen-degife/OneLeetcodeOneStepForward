@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0424-longest-repeating-character-replacement) |
 | [0496-next-greater-element-i](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0560-subarray-sum-equals-k) |
+| [0621-task-scheduler](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0621-task-scheduler) |
 | [0904-fruit-into-baskets](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0904-fruit-into-baskets) |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
 ## Array
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0503-next-greater-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0560-subarray-sum-equals-k) |
+| [0621-task-scheduler](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0621-task-scheduler) |
 | [0622-design-circular-queue](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0641-design-circular-deque) |
 | [0704-binary-search](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0704-binary-search) |
@@ -177,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0316-remove-duplicate-letters](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0316-remove-duplicate-letters) |
 | [0402-remove-k-digits](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0409-longest-palindrome) |
+| [0621-task-scheduler](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0621-task-scheduler) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 ## Trie
@@ -195,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0347-top-k-frequent-elements) |
+| [0621-task-scheduler](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0621-task-scheduler) |
 | [0905-sort-array-by-parity](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0912-sort-an-array) |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/2545-sort-the-students-by-their-kth-score) |
@@ -330,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0215-kth-largest-element-in-an-array) |
 | [0239-sliding-window-maximum](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0239-sliding-window-maximum) |
 | [0347-top-k-frequent-elements](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0347-top-k-frequent-elements) |
+| [0621-task-scheduler](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0621-task-scheduler) |
 | [0912-sort-an-array](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0912-sort-an-array) |
 ## Merge Sort
 |  |
@@ -348,6 +353,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0347-top-k-frequent-elements) |
+| [0621-task-scheduler](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0621-task-scheduler) |
 | [0912-sort-an-array](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0912-sort-an-array) |
 ## Quicksort
 |  |
