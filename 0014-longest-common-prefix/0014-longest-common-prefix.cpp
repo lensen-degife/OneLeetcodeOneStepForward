@@ -1,43 +1,55 @@
-#include <array>
-#include <memory>
-#include <string>
-#include <vector>
+class TrieNode {
+public:
+    TrieNode* children[26];
+    bool isLeaf;
+    int childCount; // Tracks how many branches exist at this node
+
+    TrieNode() {
+        isLeaf = false;
+        childCount = 0;
+        for (int i = 0; i < 26; i++) {
+            children[i] = nullptr;
+        }
+    }
+};
 
 class Solution {
-    struct TrieNode {
-        std::array<std::unique_ptr<TrieNode>, 26> children{};
-        int childCount = 0;
-        bool isEnd = false;
-    };
+private:
+    void insert(TrieNode* root, const string& word) {
+        TrieNode* curr = root;
+        for (char c : word) {
+            int idx = c - 'a';
+            if (curr->children[idx] == nullptr) {
+                curr->children[idx] = new TrieNode();
+                curr->childCount++; // Increment when a new branch is created
+            }
+            curr = curr->children[idx];
+        }
+        curr->isLeaf = true;
+    }
 
 public:
-    std::string longestCommonPrefix(std::vector<std::string>& strs) {
+    string longestCommonPrefix(vector<string>& strs) {
         if (strs.empty()) return "";
 
-        auto root = std::make_unique<TrieNode>();
+        TrieNode* root = new TrieNode();
 
-        for (const std::string& word : strs) {
+        // 1. Insert all words into the Trie
+        for (const string& word : strs) {
+            // If any string is empty, the common prefix is immediately ""
             if (word.empty()) return "";
-            TrieNode* curr = root.get();
-            for (char ch : word) {
-                int idx = ch - 'a';
-                if (!curr->children[idx]) {
-                    curr->children[idx] = std::make_unique<TrieNode>();
-                    curr->childCount++;
-                }
-                curr = curr->children[idx].get();
-            }
-            curr->isEnd = true;
+            insert(root, word);
         }
 
-        std::string prefix;
-        TrieNode* curr = root.get();
+        // 2. Walk down the Trie while there is only 1 child and no word has ended
+        string prefix = "";
+        TrieNode* curr = root;
 
-        while (curr->childCount == 1 && !curr->isEnd) {
-            for (int i = 0; i < 26; ++i) {
-                if (curr->children[i]) {
-                    prefix.push_back(static_cast<char>('a' + i));
-                    curr = curr->children[i].get();
+        while (curr->childCount == 1 && !curr->isLeaf) {
+            for (int i = 0; i < 26; i++) {
+                if (curr->children[i] != nullptr) {
+                    prefix += (char)('a' + i);
+                    curr = curr->children[i];
                     break;
                 }
             }
