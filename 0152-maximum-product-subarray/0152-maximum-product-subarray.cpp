@@ -1,6 +1,7 @@
 class Solution {
 public:
     int maxProduct(vector<int>& nums) {
+
         int maxp = -10;
         int n = nums.size();
         for (int i = 0; i < n; i++) {
