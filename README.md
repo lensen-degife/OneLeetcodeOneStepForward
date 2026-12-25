@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0054-spiral-matrix) |
+| [0056-merge-intervals](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0079-word-search) |
@@ -194,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0015-3sum) |
+| [0056-merge-intervals](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0088-merge-sorted-array) |
 | [0179-largest-number](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0179-largest-number) |
@@ -364,6 +366,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Quicksort
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0075-sort-colors) |
 ## Bubble Sort
 |  |
