@@ -7,7 +7,7 @@ public:
         int totalCost = 0;
 
         for (int i = 0; i < gas.size(); i++) {
-             totalGas += gas[i];
+            totalGas += gas[i];
             totalCost += cost[i];
             tank += gas[i] - cost[i];
             if (tank < 0) {
@@ -15,7 +15,7 @@ public:
                 index = i + 1;
             }
         }
-         if (totalCost > totalGas)
+        if (totalCost > totalGas)
             return -1;
         return index;
     }
