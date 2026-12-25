@@ -3,16 +3,17 @@ public:
     bool lemonadeChange(vector<int>& bills) {
         int collect5 = 0;
         int collect10 = 0;
-
         for (int bill : bills) {
             if (bill == 5) {
                 collect5++;
             } else if (bill == 10) {
-                if (collect5 == 0) return false;
+                if (collect5 == 0)
+                    return false;
                 collect5--;
                 collect10++;
-            } else { // bill == 20
-                if (collect10 > 0 && collect5 > 0) {
+
+            } else {
+                if (collect5 > 0 && collect10 > 0) {
                     collect10--;
                     collect5--;
                 } else if (collect5 >= 3) {
@@ -22,7 +23,6 @@ public:
                 }
             }
         }
-
         return true;
     }
 };
