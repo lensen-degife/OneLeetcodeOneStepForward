@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0268-missing-number) |
 | [0273-integer-to-english-words](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0273-integer-to-english-words) |
+| [0343-integer-break](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0343-integer-break) |
 | [0445-add-two-numbers-ii](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0445-add-two-numbers-ii) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2409-count-days-spent-together](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/2409-count-days-spent-together) |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0118-pascals-triangle) |
 | [0152-maximum-product-subarray](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0152-maximum-product-subarray) |
 | [0300-longest-increasing-subsequence](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0300-longest-increasing-subsequence) |
+| [0343-integer-break](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0343-integer-break) |
 ## Recursion
 |  |
 | ------- |
