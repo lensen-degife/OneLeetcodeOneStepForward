@@ -134,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0179-largest-number](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0179-largest-number) |
 | [0189-rotate-array](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0189-rotate-array) |
+| [0200-number-of-islands](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0238-product-of-array-except-self) |
@@ -391,6 +392,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0128-longest-consecutive-sequence) |
+| [0200-number-of-islands](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0200-number-of-islands) |
 ## Sliding Window
 |  |
 | ------- |
@@ -416,6 +418,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0054-spiral-matrix) |
 | [0079-word-search](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0079-word-search) |
+| [0200-number-of-islands](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0200-number-of-islands) |
 | [0994-rotting-oranges](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0994-rotting-oranges) |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/2545-sort-the-students-by-their-kth-score) |
 ## Prefix Sum
@@ -441,6 +444,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0144-binary-tree-preorder-traversal) |
+| [0200-number-of-islands](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 ## Algorithm X
@@ -479,6 +483,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0200-number-of-islands](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0226-invert-binary-tree) |
 | [0994-rotting-oranges](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0994-rotting-oranges) |
 ## Binary Tree
