@@ -160,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0912-sort-an-array](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0912-sort-an-array) |
 | [0994-rotting-oranges](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0994-rotting-oranges) |
 | [1381-design-a-stack-with-increment-operation](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/1381-design-a-stack-with-increment-operation) |
+| [1584-min-cost-to-connect-all-points](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/1584-min-cost-to-connect-all-points) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2073-time-needed-to-buy-tickets](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/2073-time-needed-to-buy-tickets) |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/2545-sort-the-students-by-their-kth-score) |
@@ -396,6 +397,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0200-number-of-islands) |
 | [0785-is-graph-bipartite](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0785-is-graph-bipartite) |
+| [1584-min-cost-to-connect-all-points](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/1584-min-cost-to-connect-all-points) |
 ## Sliding Window
 |  |
 | ------- |
@@ -543,6 +545,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0207-course-schedule](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0207-course-schedule) |
 | [0785-is-graph-bipartite](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0785-is-graph-bipartite) |
+| [1584-min-cost-to-connect-all-points](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/1584-min-cost-to-connect-all-points) |
 ## Topological Sort
 |  |
 | ------- |
@@ -559,4 +562,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0785-is-graph-bipartite) |
+## Minimum Spanning Tree
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/1584-min-cost-to-connect-all-points) |
+## Prim's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/1584-min-cost-to-connect-all-points) |
+## Kruskal's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/1584-min-cost-to-connect-all-points) |
+## Borůvka's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/1584-min-cost-to-connect-all-points) |
 <!---LeetCode Topics End-->
