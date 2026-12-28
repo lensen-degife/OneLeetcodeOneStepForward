@@ -395,6 +395,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0200-number-of-islands) |
+| [0785-is-graph-bipartite](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0785-is-graph-bipartite) |
 ## Sliding Window
 |  |
 | ------- |
@@ -450,6 +451,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0207-course-schedule) |
 | [0226-invert-binary-tree](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0785-is-graph-bipartite](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0785-is-graph-bipartite) |
 ## Algorithm X
 |  |
 | ------- |
@@ -489,6 +491,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0207-course-schedule) |
 | [0226-invert-binary-tree](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0226-invert-binary-tree) |
+| [0785-is-graph-bipartite](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0785-is-graph-bipartite) |
 | [0994-rotting-oranges](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0994-rotting-oranges) |
 ## Binary Tree
 |  |
@@ -539,6 +542,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0207-course-schedule) |
+| [0785-is-graph-bipartite](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0785-is-graph-bipartite) |
 ## Topological Sort
 |  |
 | ------- |
@@ -547,4 +551,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0207-course-schedule) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
