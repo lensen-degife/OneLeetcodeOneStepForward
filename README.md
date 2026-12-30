@@ -162,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0905-sort-array-by-parity](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0912-sort-an-array) |
 | [0994-rotting-oranges](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0994-rotting-oranges) |
+| [1356-sort-integers-by-the-number-of-1-bits](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1381-design-a-stack-with-increment-operation](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/1381-design-a-stack-with-increment-operation) |
 | [1584-min-cost-to-connect-all-points](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/1584-min-cost-to-connect-all-points) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/1823-find-the-winner-of-the-circular-game) |
@@ -228,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0767-reorganize-string](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0767-reorganize-string) |
 | [0905-sort-array-by-parity](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0912-sort-an-array) |
+| [1356-sort-integers-by-the-number-of-1-bits](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/2545-sort-the-students-by-their-kth-score) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -268,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0338-counting-bits) |
+| [1356-sort-integers-by-the-number-of-1-bits](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 ## Stack
 |  |
 | ------- |
@@ -386,6 +389,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0767-reorganize-string) |
 | [0912-sort-an-array](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0912-sort-an-array) |
+| [1356-sort-integers-by-the-number-of-1-bits](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 ## Quicksort
 |  |
 | ------- |
