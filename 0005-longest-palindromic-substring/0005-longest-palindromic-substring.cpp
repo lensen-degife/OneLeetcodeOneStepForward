@@ -1,29 +1,34 @@
 class Solution {
 public:
     string longestPalindrome(string s) {
-        int n = s.size();
-        if (n == 0) return "";
-
-        int bestStart = 0;
-        int bestLen = 1;
-
-        auto expand = [&](int left, int right) {
-            while (left >= 0 && right < n && s[left] == s[right]) {
-                int len = right - left + 1;
-                if (len > bestLen) {
-                    bestStart = left;
-                    bestLen = len;
+        string result = "";
+        int n = s.size() - 1;
+        
+        for (int i = 0; i <= n; i++) {
+            for (int j = i; j <= n; j++) { // 1. Start at 'i' to catch 1-letter palindromes
+                if (j - i + 1 > result.size() && isPalindrome(s, i, j)) {
+                    result = ""; // 2. Reset result before building the new substring
+                    int left = i;
+                    int right = j;
+                    while (left <= right) {
+                        result += s[left];
+                        left++;
+                    }
                 }
-                left--;
-                right++;
             }
-        };
-
-        for (int i = 0; i < n; i++) {
-            expand(i, i);     
-            expand(i, i + 1); 
         }
+        return result;
+    }
 
-        return s.substr(bestStart, bestLen);
+    // 3. Pass by const reference to prevent copying the string on every call
+    bool isPalindrome(const string& s, int left, int right) {
+        while (left < right) {
+            if (s[left] != s[right]) {
+                return false;
+            }
+            left++;
+            right--;
+        }
+        return true;
     }
 };
