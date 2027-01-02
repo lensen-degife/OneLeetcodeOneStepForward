@@ -369,6 +369,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0239-sliding-window-maximum) |
 | [0347-top-k-frequent-elements](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0347-top-k-frequent-elements) |
 | [0621-task-scheduler](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0621-task-scheduler) |
+| [0743-network-delay-time](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0743-network-delay-time) |
 | [0767-reorganize-string](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0767-reorganize-string) |
 | [0912-sort-an-array](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0912-sort-an-array) |
 ## Merge Sort
@@ -464,6 +465,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0207-course-schedule) |
 | [0226-invert-binary-tree](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0743-network-delay-time](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0785-is-graph-bipartite) |
 ## Algorithm X
 |  |
@@ -505,6 +507,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0207-course-schedule) |
 | [0226-invert-binary-tree](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0226-invert-binary-tree) |
+| [0743-network-delay-time](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0785-is-graph-bipartite) |
 | [0994-rotting-oranges](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0994-rotting-oranges) |
 ## Binary Tree
@@ -556,6 +559,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0207-course-schedule) |
+| [0743-network-delay-time](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0785-is-graph-bipartite) |
 | [1584-min-cost-to-connect-all-points](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/1584-min-cost-to-connect-all-points) |
 ## Topological Sort
@@ -590,4 +594,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1584-min-cost-to-connect-all-points](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/1584-min-cost-to-connect-all-points) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0743-network-delay-time) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/lensen-degife/OneLeetcodeOneStepForward/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
